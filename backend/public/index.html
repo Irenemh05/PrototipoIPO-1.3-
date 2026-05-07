@@ -1,0 +1,392 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nano-bot</title>
+    <link href="styles.css" rel="stylesheet">
+    <script src="script.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+   <header class="header">
+
+    <div class="logo-nav-container">
+        <div class="logo">
+            <img src="logo.png" alt="Logo">
+        </div>
+
+       <nav class="navigation">
+    <ul>
+        <li class="menu-desplegable">
+            <a href="#" onclick="mostrar('inicio')">Inicio</a>
+    
+            <ul class="submenu">
+                <li><a href="#beneficios" onclick="mostrar('inicio')">Beneficios</a></li>
+                <li><a href="#opiniones" onclick="mostrar('inicio')">Opiniones</a></li>
+                <li><a href="#contacto" onclick="mostrar('inicio')">Contacto</a></li>
+            </ul>
+        </li>
+        
+        <li><a href="#" onclick="mostrar('cuenta')">Cuenta</a></li>
+        <li><a href="#" onclick="actualizarEstado(); mostrar('estado')">Estado</a></li>
+        <li><a href="#" onclick="mostrar('historial')">Historial</a></li>
+    </ul>
+</nav>
+        <div class="botones">
+            <a href="inicioSesion.html" class="btn-sesion">Iniciar sesión</a>
+            <a href="registrar.html" class="btn-sesion registrar">Registrarse</a>
+        </div>
+    </div>
+</header>
+</header>
+
+<main>
+    <div id="inicio" class="seccion activa">
+        <div class="contenido-inicio">
+            <h1>Bienvenido a Nano-bot</h1>
+            <h2>Nano bots que cuidan tu salud 24/7</h2>
+            <p>
+                Nuestros nano bots de última generación monitorean continuamente tu bienestar, 
+                detectan cualquier irregularidad a tiempo y te envían recomendaciones personalizadas 
+                directamente a tu dispositivo móvil. Olvídate de preocupaciones: con Nano Bots, tu 
+                salud está bajo control las 24 horas del día.
+            </p>
+            <div class="botones-inicio">
+    <a href="#beneficios" class="btn-principal">Conoce más</a>
+</div>
+        </div>
+    </section>
+    <section id="beneficios" class="beneficios">
+        <div class="container"> 
+             <h2>Como Nano Bots transforma tu bienestar</h2>
+        <p>Nuestros nano bots combinan tecnología avanzada con inteligencia artificial para ofrecerte un monitoreo integral de tu salud. Descubre todas las funciones que te ayudan a mantenerte en equilibrio físico y mental. </p>
+
+   </div>
+    <div class="container">
+        <h2>Funciones que transforman tu bienestar</h2>
+        <div class="carrusel">
+
+            <div class="tarjeta">
+                <div class="icono">❤️</div>
+                <h3>Monitoreo cardíaco</h3>
+                <p>Detecta anomalías en tu ritmo cardíaco 24/7. Envía alertas inmediatas si detecta irregularidades y permite consultar historial completo en la app.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">🛌</div>
+                <h3>Seguimiento del sueño</h3>
+                <p>Registra tus ciclos de sueño y analiza la calidad de tu descanso. Recibe recomendaciones personalizadas para dormir mejor y optimizar tus horas de recuperación.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">⚠️</div>
+                <h3>Alertas de salud</h3>
+                <p>Notificaciones instantáneas si detecta algún riesgo. Te ayuda a prevenir situaciones de emergencia y tomar decisiones rápidas para tu bienestar.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">📱</div>
+                <h3>Conexión con la app</h3>
+                <p>Todos los datos se sincronizan automáticamente con tu app. Podrás ver gráficos, historial de métricas y recibir consejos basados en inteligencia artificial.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">💧</div>
+                <h3>Hidratación inteligente</h3>
+                <p>Te recuerda beber agua según tu actividad física y estado de hidratación. Nano Bots calcula tus necesidades individuales de líquidos durante el día.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">🏃‍♂️</div>
+                <h3>Actividad física</h3>
+                <p>Monitorea tu movimiento, pasos y calorías quemadas. Recibe recomendaciones para mantenerte activo y mejorar tu resistencia física de manera segura.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">🧘‍♀️</div>
+                <h3>Control de estrés</h3>
+                <p>Analiza tus niveles de estrés y frecuencia respiratoria. Te sugiere ejercicios de relajación y técnicas de respiración para equilibrar tu mente y cuerpo.</p>
+            </div>
+
+            <div class="tarjeta">
+                <div class="icono">📊</div>
+                <h3>Reportes personalizados</h3>
+                <p>Recibe resúmenes semanales y mensuales sobre tu salud. Visualiza tendencias y mejora tu bienestar con decisiones basadas en datos reales.</p>
+            </div>
+
+        </div>
+    </div>
+    </section>
+    <section id="opiniones" class="opiniones">
+    <div class="container">
+        <h2>Lo que dicen nuestros usuarios</h2>
+        <p class="intro-opiniones">
+            En Nano Bots nos importa cada experiencia y cada comentario de quienes confían en nuestra tecnología. 
+            Escuchar a nuestros usuarios nos permite mejorar continuamente el servicio, identificar áreas de oportunidad 
+            y garantizar que nuestros dispositivos y nuestra app ofrezcan un monitoreo de salud confiable y personalizado. 
+            Cada opinión no solo nos ayuda a crecer, sino que también inspira a otros a tomar decisiones informadas sobre su bienestar. 
+            Valoramos sus experiencias, sugerencias y comentarios, porque nuestro objetivo es acompañarte de manera segura y efectiva 
+            en cada momento de tu día, brindándote tranquilidad y control sobre tu salud.
+        </p>
+        <div class="carrusel-opiniones">
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Ana P.</h3>
+                <div class="estrellas">⭐⭐⭐⭐</div>
+                <p>“Desde que uso los Nano Bots, mi presión arterial se mantiene estable y me siento más segura. La app me ayuda a entender mis datos y actuar a tiempo.”</p>
+            </div>
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Carlos R.</h3>
+                <div class="estrellas">⭐⭐⭐</div>
+                <p>“La idea es excelente y los datos son precisos, pero me gustaría que se integrara con mi smartwatch para centralizar toda mi información en un solo lugar.”</p>
+            </div>
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Laura M.</h3>
+                <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                <p>“La experiencia ha sido increíble. Los Nano Bots detectaron pequeñas irregularidades que nunca hubiera notado, y te guía paso a paso para mejorar tu salud.”</p>
+            </div>
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Mario S.</h3>
+                <div class="estrellas">⭐⭐⭐⭐</div>
+                <p>“Muy útil y fácil de usar. Me da tranquilidad saber que mi salud está siendo monitoreada continuamente.”</p>
+            </div>
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Patricia L.</h3>
+                <div class="estrellas">⭐⭐⭐⭐⭐</div>
+                <p>“Los Nano Bots me ayudan a mantener un control completo de mi bienestar. La información es clara y la app muy intuitiva.”</p>
+            </div>
+
+            <div class="tarjeta-opinion">
+                <div class="foto">👤</div>
+                <h3>Jorge T.</h3>
+                <div class="estrellas">⭐⭐⭐</div>
+                <p>“Muy buena idea, aunque me gustaría que las notificaciones fueran más personalizables según mi horario.”</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="contacto" class="contacto">
+    <div class="container">
+        <h2>Contáctanos</h2>
+        <p class="intro-contacto">
+            Si tienes dudas, sugerencias o quieres saber más sobre nuestros Nano Bots, escríbenos. 
+            Estamos aquí para ayudarte y responder tus preguntas lo más rápido posible.
+        </p>
+
+        <form class="form-contacto">
+            <input type="text" name="nombre" placeholder="Tu nombre" required>
+            <input type="email" name="email" placeholder="Tu correo electrónico" required>
+            <textarea name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+            <button type="submit" class="btn-contacto">Enviar mensaje</button>
+        </form>
+
+        <div class="info-contacto">
+            <p>Email: contacto@nano-bot.com</p>
+            <p>Teléfono: +34 123 123 456</p>
+           
+        </div>
+    </div>
+
+        
+       </div>
+ <div id="cuenta" class="seccion">
+    <div class="contenido-inicio">
+        <h1>Mi Perfil</h1>
+        <div class="tarjeta-datos">
+            <div class="foto-perfil">👤</div>
+            <p><strong>Nombre:</strong> <span id="perfil-nombre">Cargando...</span></p>
+            <p><strong>Usuario:</strong> <span id="perfil-username">@usuario</span></p>
+            <p><strong>Correo:</strong> <span id="perfil-correo">email@ejemplo.com</span></p>
+            <p><strong>ID de Usuario:</strong> #<span id="perfil-id">0000</span></p>
+            <p><strong>Teléfono:</strong> <span id="perfil-telefono">---</span></p>
+<p><strong>Dirección:</strong> <span id="perfil-direccion">---</span></p>
+            
+            <button class="btn-principal">Editar Perfil</button>
+        </div>
+    </div>
+</div>
+<div id="estado" class="seccion">
+    <div class="contenido-inicio">
+        <h1>Estado de Salud</h1>
+        <p>Monitoreo de nanobots en tiempo real</p>
+        
+        <div class="container">
+
+            <div class="carrusel">
+                <div class="tarjeta">
+                    <div class="icono">❤️</div>
+                    <h3>frecuencia Cardíaca</h3>
+                    <p class="valor-metrica" id="ritmoCardiacoValor">72 bpm</p>
+                </div>
+                
+                <div class="tarjeta">
+                    <div class="icono">🩸</div>
+                    <h3>Oxígeno en sangre</h3>
+                    <p class="valor-metrica" id="oxigenoValor">98%</p>
+                </div>
+                
+                <div class="tarjeta">
+                    <div class="icono">🌡️</div>
+                    <h3>Temperatura corporal</h3>
+                    <p class="valor-metrica" id="temperaturaValor">36.5°C</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🛌</div>
+                    <h3>Calidad del sueño</h3>
+                    <p class="valor-metrica" id="suenoValor">7h 15m</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">💧</div>
+                    <h3>Hidratación</h3>
+                    <p class="valor-metrica" id="hidratacionValor">68%</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🏃‍♂️</div>
+                    <h3>Pasos</h3>
+                    <p class="valor-metrica" id="pasosValor">8,432</p>
+                </div>
+                  <div class="tarjeta">
+                    <div class="icono">🧬</div>
+                    <h3>Inflamación del cuerpo</h3>
+                    <p class="valor-metrica" id="inflamacionValor">Baja</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">⚡</div>
+                    <h3>Energía diaria</h3>
+                    <p class="valor-metrica" id="energiaValor">Alta</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🧠</div>
+                    <h3>Estado mental</h3>
+                    <p class="valor-metrica" id="mentalValor">Tranquilo</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🫀</div>
+                    <h3>Circulación sanguínea</h3>
+                    <p class="valor-metrica" id="circulacionValor">Buena</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🧫</div>
+                    <h3>Estado de la sangre</h3>
+                    <p class="valor-metrica" id="sangreValor">Óptimo</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🤖</div>
+                    <h3>Nanobots activos</h3>
+                    <p class="valor-metrica" id="nanoValor">Funcionando correctamente</p>
+                </div>
+
+                <div class="tarjeta">
+                    <div class="icono">🛡️</div>
+                    <h3>Defensas del cuerpo</h3>
+                    <p class="valor-metrica" id="defensasValor">Fuertes</p>
+                </div>
+     
+            </div>
+        </div>
+
+        <div class="resumen-salud">
+            <h2 id="saludTotal" class="ok">Salud General: Excelente</h2>
+        </div>
+    </div>
+</div>
+
+
+<div id="historial" class="seccion">
+    <div class="historial-container">
+        
+        <div class="historial-header">
+            <h2>Registro de Actividad Celular</h2>
+            <p>Intervenciones recientes de tu enjambre de nanobots</p>
+            
+            <div class="filtros-historial">
+                <button class="filtro activo">Hoy</button>
+                <button class="filtro">Esta Semana</button>
+                <button class="filtro">Alertas Críticas</button>
+            </div>
+        </div>
+
+        <div class="historial-contenido">
+           <div class="historial-resumen">
+            <div class="resumen-item ok">
+                <span class="resumen-valor" id="resumenLecturas">0</span>
+                <span class="resumen-label">Lecturas de Hoy</span>
+            </div>
+    
+            <div class="resumen-item alerta">
+                <span class="resumen-valor" id="resumenAvisos">0</span>
+                <span class="resumen-label">Avisos Registrados</span>
+            </div>
+    
+            <div class="resumen-item azul">
+                <span class="resumen-valor" id="resumenEficiencia">0%</span>
+                <span class="resumen-label">Señal de Sensores</span>
+            </div>
+    </div>
+     <div class="linea-tiempo">
+                
+                <div class="evento azul">
+                    <div class="evento-punto"></div>
+                    <div class="evento-hora">Hace 5 min</div>
+                    <div class="evento-detalle">
+                        <h4>Monitorización activa</h4>
+                        <p>La red de biosensores funciona correctamente. Sus constantes vitales están siendo registradas de forma continua y segura.</p>
+                    </div>
+                </div>
+
+                <div class="evento ok">
+                    <div class="evento-punto"></div>
+                    <div class="evento-hora">Hace 2 horas</div>
+                    <div class="evento-detalle">
+                        <h4>Parámetros de bienestar óptimos</h4>
+                        <p>Sus niveles de descanso y temperatura se encuentran estables. Los registros indican un buen estado general.</p>
+                    </div>
+                </div>
+
+                <div class="evento alerta">
+                    <div class="evento-punto"></div>
+                    <div class="evento-hora">Hace 4 horas</div>
+                    <div class="evento-detalle">
+                        <h4>Aviso de hidratación</h4>
+                        <p>Los niveles de líquidos en su cuerpo eran inferiores a lo recomendado. El sistema sugirió beber un vaso de agua para mantener la hidratación.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Nano-bot. Todos los derechos reservados.</p>
+        </div>
+       </footer>
+
+
+     
+</main>
+</body>
+</html>
